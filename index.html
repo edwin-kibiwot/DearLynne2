@@ -1,0 +1,755 @@
+
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Lynne ❤️</title>
+
+<style>
+*{box-sizing:border-box}
+:root{
+  --pink:#ff85bc;
+  --purple:#b88aff;
+  --blue:#829dff;
+  --white:#fff4fb;
+  --muted:#d8c3e4;
+  --glass:rgba(255,255,255,.075);
+}
+body{
+  margin:0;
+  min-height:100vh;
+  color:var(--white);
+  font-family:system-ui,Arial,sans-serif;
+  background:linear-gradient(145deg,#39152f,#211332,#11142d);
+  background-attachment:fixed;
+  overflow-x:hidden;
+}
+main{
+  position:relative;
+  z-index:2;
+  width:min(100%,680px);
+  margin:auto;
+  padding:20px 16px 35px;
+}
+.hidden{display:none!important}
+.screen{animation:appear .4s ease}
+@keyframes appear{
+  from{opacity:0;transform:translateY(10px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.hero{text-align:center;padding:32px 0 20px}
+.heart{
+  display:inline-block;
+  font-size:65px;
+  filter:drop-shadow(0 0 18px #ff70ac);
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{
+  50%{transform:scale(1.12)}
+}
+h1,h2,h3{
+  font-family:Georgia,serif;
+  color:#ffd0e8;
+}
+h1{
+  font-size:clamp(42px,11vw,72px);
+  margin:10px 0;
+  background:linear-gradient(90deg,#ff9acb,#d0a1ff,#a9baff);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+}
+h2{font-size:30px;line-height:1.3}
+h3{font-size:22px;margin:0 0 10px}
+p{line-height:1.85}
+.muted,small{color:var(--muted)}
+.center{text-align:center}
+.card{
+  background:var(--glass);
+  border:1px solid rgba(255,185,225,.22);
+  border-radius:24px;
+  padding:22px;
+  margin:16px 0;
+  box-shadow:0 12px 35px #0002;
+}
+button,input,textarea{font:inherit}
+button{
+  color:white;
+  border:0;
+  border-radius:16px;
+  padding:14px 18px;
+  background:linear-gradient(110deg,#d83c91,#8655d8);
+  cursor:pointer;
+  font-weight:600;
+}
+button:active{transform:scale(.97)}
+button:focus-visible,input:focus-visible{
+  outline:2px solid #ffb3dc;
+  outline-offset:3px;
+}
+.full{width:100%}
+.secondary{
+  background:#ffffff0d;
+  border:1px solid #ffffff30;
+}
+input,textarea{
+  width:100%;
+  padding:15px;
+  color:white;
+  background:#ffffff0b;
+  border:1px solid #ffb7df55;
+  border-radius:14px;
+  margin:10px 0;
+}
+input::placeholder,textarea::placeholder{color:#c9b4d4}
+#gate{
+  min-height:85vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+.error{color:#ffb3c5;font-size:14px}
+.tag{
+  display:inline-block;
+  border-radius:30px;
+  padding:8px 14px;
+  color:#ffc5e4;
+  background:#ff8fc51a;
+  border:1px solid #ff8fc53b;
+  font-size:13px;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+}
+.tile{
+  min-height:125px;
+  padding:18px 10px;
+  background:linear-gradient(145deg,#ffffff12,#ffffff05);
+  border:1px solid #ffb7df33;
+  text-align:center;
+  line-height:1.5;
+}
+.tile .emoji{
+  display:block;
+  font-size:34px;
+  margin-bottom:8px;
+}
+.tile small{
+  display:block;
+  font-weight:400;
+  font-size:12px;
+}
+.back{margin:8px 0 14px}
+.signature{
+  color:var(--pink);
+  font:italic 22px Georgia,serif;
+  text-align:right;
+  margin-top:22px;
+}
+.poem{
+  font:italic 21px/1.9 Georgia,serif;
+  white-space:pre-line;
+}
+.countdown{
+  font-size:32px;
+  color:var(--pink);
+  font-weight:700;
+  font-variant-numeric:tabular-nums;
+}
+.big-icon{font-size:54px;text-align:center}
+.archive-item{
+  width:100%;
+  text-align:left;
+  margin:8px 0;
+  background:#ffffff0c;
+  border:1px solid #ffffff22;
+}
+.float{
+  position:fixed;
+  bottom:-40px;
+  pointer-events:none;
+  z-index:1;
+  animation:rise 9s linear forwards;
+}
+@keyframes rise{
+  from{opacity:.5;transform:translateY(0)}
+  to{opacity:0;transform:translateY(-115vh) rotate(35deg)}
+}
+footer{
+  text-align:center;
+  color:var(--muted);
+  font-size:13px;
+  margin:30px 0 10px;
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation:none!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<section id="gate" class="screen">
+  <header class="hero">
+    <span class="heart">💗</span>
+    <h1>For Lynne</h1>
+    <p class="muted">A little world made especially for you.</p>
+  </header>
+
+  <div class="card center">
+    <div class="big-icon">🔐</div>
+    <h2>Private Entrance</h2>
+    <p>Enter the password to discover your surprises.</p>
+
+    <form id="loginForm">
+      <input id="password" type="password"
+        placeholder="Enter password"
+        autocomplete="current-password" required
+        aria-label="Website password">
+
+      <label class="muted">
+        <input id="showPassword" type="checkbox"
+          style="width:auto">
+        Show password
+      </label>
+
+      <button class="full" type="submit">
+        Unlock your world ❤️
+      </button>
+      <p id="loginError" class="error hidden" role="alert">
+        Incorrect password. Try again.
+      </p>
+    </form>
+  </div>
+</section>
+
+<section id="home" class="screen hidden">
+  <header class="hero">
+    <span class="heart">💗</span>
+    <h1>For Lynne</h1>
+    <p class="muted">A new surprise every day, just for you.</p>
+    <span class="tag" id="todayTag"></span>
+  </header>
+
+  <div class="card center">
+    <h2>Welcome, Lynne ❤️</h2>
+    <p>Every day is another page. Explore today's little collection of surprises.</p>
+  </div>
+
+  <div class="grid">
+    <button class="tile" onclick="openPage('letter')">
+      <span class="emoji">💌</span>Daily letter
+      <small>Read today's note</small>
+    </button>
+    <button class="tile" onclick="openPage('appreciation')">
+      <span class="emoji">🌹</span>Appreciation
+      <small>A thoughtful reminder</small>
+    </button>
+    <button class="tile" onclick="openPage('poem')">
+      <span class="emoji">📝</span>Daily poem
+      <small>Words for you</small>
+    </button>
+    <button class="tile" onclick="openPage('gift')">
+      <span class="emoji">🎁</span>Mystery gift
+      <small>Open a surprise</small>
+    </button>
+    <button class="tile" onclick="openPage('secret')">
+      <span class="emoji">🔐</span>Secret note
+      <small>Hidden message</small>
+    </button>
+    <button class="tile" onclick="openPage('question')">
+      <span class="emoji">💭</span>Daily question
+      <small>Think and share</small>
+    </button>
+    <button class="tile" onclick="openPage('wish')">
+      <span class="emoji">🌠</span>A wish for you
+      <small>Today's good wish</small>
+    </button>
+    <button class="tile" onclick="openPage('archive')">
+      <span class="emoji">📖</span>Past surprises
+      <small>Revisit earlier days</small>
+    </button>
+  </div>
+
+  <div class="card center">
+    <h3>🌙 Tomorrow's surprise</h3>
+    <div id="countdown" class="countdown">00:00:00</div>
+    <small>Unlocks at midnight, Kenya time</small>
+  </div>
+
+  <button class="secondary full" onclick="lockSite()">
+    🔒 Lock website
+  </button>
+</section>
+
+<section id="detail" class="screen hidden">
+  <button class="secondary back" onclick="openPage('home')">
+    ← Back to home
+  </button>
+  <div class="card">
+    <div id="detailIcon" class="big-icon"></div>
+    <h2 id="detailTitle"></h2>
+    <span class="tag" id="detailDate"></span>
+    <div id="detailBody"></div>
+  </div>
+</section>
+
+<section id="archive" class="screen hidden">
+  <button class="secondary back" onclick="openPage('home')">
+    ← Back to home
+  </button>
+  <div class="card">
+    <h2>📖 Surprise collection</h2>
+    <p class="muted">Previous days, kept here for you.</p>
+    <div id="archiveList"></div>
+    <button id="more" class="full secondary" onclick="loadMore()">
+      Show older days
+    </button>
+  </div>
+</section>
+
+<footer>Created by Teddy EK with love ❤️</footer>
+</main>
+
+<script>
+const PASSWORD = "Teddy";
+const START_DATE = "2026-12-24";
+const DAY = 86400000;
+const OFFSET = 3 * 3600000;
+const START = Date.parse(START_DATE + "T00:00:00Z") / DAY;
+
+const openings = [
+  "Hey Lynne, here's a little note for you today.",
+  "Dear Lynne, I wanted to make this moment special.",
+  "Lynne, welcome to another page of your surprise collection.",
+  "Hey you, I hope these words brighten your day.",
+  "Dear Lynne, this letter is a small reminder of my appreciation.",
+  "Lynne, today deserves a thoughtful message.",
+  "Hey Lynne, I hope you're having a beautiful day.",
+  "Dear Lynne, here's something I wanted you to know.",
+  "Lynne, this page was made with care.",
+  "Dear Lynne, let's celebrate another new day.",
+  "Hey Lynne, here's a little surprise from me.",
+  "Lynne, I hope you enjoy today's letter."
+];
+
+const themes = [
+  {
+    title:"A little sunshine",
+    lines:[
+      "You remind me of a warm morning, gentle and full of possibility.",
+      "I hope your day feels as bright as sunlight through a window.",
+      "If I could send sunshine in an envelope, I would.",
+      "Some thoughts bring light into an ordinary day.",
+      "A little warmth can make a big difference.",
+      "Here's a reminder that brighter days are always possible."
+    ],
+    gift:"☀️ A pocket-sized sun, a little warmth for your day.",
+    poem:"A golden morning passing by,\nA little sunshine in the sky.\nA gentle thought, a warm hello,\nA little light I hope you know."
+  },
+  {
+    title:"Written in the stars",
+    lines:[
+      "If I could collect stars, I'd save a few for this letter.",
+      "The night sky reminds me that quiet things can be beautiful.",
+      "I hope your evening is filled with peaceful thoughts.",
+      "Some thoughts sparkle, thinking of you is one of them.",
+      "I'd decorate this page with a constellation.",
+      "Even a tiny star can brighten a dark sky."
+    ],
+    gift:"🌟 A constellation, a collection of stars arranged around your name.",
+    poem:"A thousand stars above the trees,\nA quiet sky, a gentle breeze.\nOne little wish, one shining view,\nA sky of lights I wish for you."
+  },
+  {
+    title:"A garden of thoughts",
+    lines:[
+      "I'd give you a flower for every kind thought I have about you.",
+      "A flower doesn't rush its blooming, and neither should you.",
+      "You deserve kindness that feels like a fresh bouquet.",
+      "I wish I could send a garden through this screen.",
+      "Every flower has its own way of being beautiful.",
+      "A bouquet of appreciation is what I'm sending today."
+    ],
+    gift:"🌷 A virtual garden, a flower for every good wish I have for you.",
+    poem:"A flower opens to the day,\nIts petals catch the light along the way.\nA gentle bloom, a lovely hue,\nThis little garden grows for you."
+  },
+  {
+    title:"The little things",
+    lines:[
+      "The smallest moments can become the most meaningful ones.",
+      "A simple conversation can be the best part of a day.",
+      "I appreciate getting to know you, one conversation at a time.",
+      "Not every meaningful moment needs a grand celebration.",
+      "Sometimes a simple hello is enough to brighten a day.",
+      "I hope we keep finding joy in ordinary moments."
+    ],
+    gift:"🫙 A jar of little moments, filled with wishes for more good conversations.",
+    poem:"No grand parade, no shining show,\nJust little moments as we go.\nA simple word, a gentle start,\nSmall things can hold a lot of heart."
+  },
+  {
+    title:"Dreams worth chasing",
+    lines:[
+      "I hope your dreams grow bigger every time you think about them.",
+      "You deserve the freedom to chase whatever inspires you.",
+      "I hope you never forget how much potential you have.",
+      "Whatever you're working toward, I hope you're proud of your progress.",
+      "Your future is a blank page, and you get to write it.",
+      "I hope your ambitions take you somewhere wonderful."
+    ],
+    gift:"📖 A dream journal, a place for every goal you want to achieve.",
+    poem:"A dream begins with just a thought,\nA little hope that can't be bought.\nA step, a spark, a sky of blue,\nA world of dreams belongs to you."
+  },
+  {
+    title:"A peaceful moment",
+    lines:[
+      "I hope today gives you a quiet moment to breathe.",
+      "You deserve peace, even when the world feels busy.",
+      "I hope you find comfort in the little things today.",
+      "May your thoughts feel lighter and your evening feel calm.",
+      "There's something beautiful about a peaceful conversation.",
+      "I hope you give yourself the kindness you give others."
+    ],
+    gift:"🕊️ A peaceful cloud, a reminder that it's okay to rest.",
+    poem:"A quiet breeze, a softer sky,\nA moment where the worries fly.\nA gentle pause, a peaceful view,\nA little calm I wish for you."
+  },
+  {
+    title:"A reason to smile",
+    lines:[
+      "I hope something makes you laugh unexpectedly today.",
+      "A good laugh can turn an ordinary day into a story.",
+      "Your happiness is something I love hearing about.",
+      "I hope your day contains a wonderfully funny moment.",
+      "There's always room for a little silliness.",
+      "I wish I could send you a smile through this message."
+    ],
+    gift:"😂 A comedy ticket, redeemable for one wonderfully silly conversation.",
+    poem:"A giggle here, a laugh right there,\nA little joy floats through the air.\nA funny thought, a happy view,\nA smile-filled day I wish for you."
+  },
+  {
+    title:"A new adventure",
+    lines:[
+      "I hope life brings you adventures worth remembering.",
+      "Every new day is another page in your story.",
+      "I hope you discover places that make you feel inspired.",
+      "There's a whole world of possibilities waiting for you.",
+      "I hope your curiosity keeps leading you toward good things.",
+      "A little adventure can begin with a simple conversation."
+    ],
+    gift:"🗺️ A treasure map, leading toward new experiences and happy memories.",
+    poem:"A winding road, a distant shore,\nA world of wonders to explore.\nA curious heart, a hopeful view,\nAn open sky belongs to you."
+  }
+];
+
+const middles = [
+  "I appreciate getting to know you, one conversation at a time.",
+  "I hope you know that your feelings and your dreams matter.",
+  "I want you to feel comfortable being yourself around me.",
+  "I appreciate the person you are, not just the impression you make.",
+  "I hope this little website reminds you that someone is thinking of you.",
+  "I enjoy learning the little things that make you who you are.",
+  "You deserve honesty, respect, and thoughtful words.",
+  "I hope we can keep sharing stories and making each other laugh.",
+  "I don't need a special occasion to write something nice for you.",
+  "I hope you always feel free to tell me what is on your mind.",
+  "I like giving you something new to discover every day.",
+  "I hope you feel appreciated whenever you visit.",
+  "I want these words to be a small, positive part of your day.",
+  "Getting to know someone is a journey, and I enjoy taking my time.",
+  "I hope you remember that you are worthy of kindness.",
+  "You don't have to be perfect. Being yourself is enough."
+];
+
+const endings = [
+  "Take care of yourself today. You deserve a good day. ❤️",
+  "Until tomorrow's surprise, keep smiling. 💗",
+  "I hope the rest of your day is peaceful and bright. 🌸",
+  "Come back tomorrow. Another little note will be waiting. 💌",
+  "Remember to give yourself credit for everything you do. ✨",
+  "I hope this letter leaves you with a happy thought. 💕",
+  "Have a beautiful day, and take things at your own pace. 🌷",
+  "Here's to more good conversations and happy moments. ❤️",
+  "May today bring you something unexpectedly wonderful. 🌟",
+  "This is your little reminder. You are appreciated. 💗",
+  "I hope your evening ends with a smile. 🌙",
+  "Stay true to yourself. That is something worth celebrating. 🌹"
+];
+
+const secrets = [
+  "I enjoy getting to know you.",
+  "Your happiness matters to me.",
+  "This little page exists because I wanted to make you smile.",
+  "You deserve thoughtful words.",
+  "I'm glad our paths crossed.",
+  "A simple hello from you can brighten a day.",
+  "I hope you feel appreciated.",
+  "There's another surprise waiting tomorrow.",
+  "I value the conversations we share.",
+  "This message is a little reminder that you matter."
+];
+
+const questions = [
+  "What is one thing that made you smile today?",
+  "If you could visit any place, where would you go?",
+  "What song matches your mood today?",
+  "What is your favorite kind of flower?",
+  "What is a dream you want to achieve?",
+  "What does your perfect peaceful day look like?",
+  "What is one funny memory you would like to share?",
+  "What is something new you want to learn?",
+  "What would you name a star?",
+  "What is your favorite way to spend a weekend?",
+  "What is one thing you are proud of this week?",
+  "What would your ideal adventure look like?"
+];
+
+const wishes = [
+  "I wish you a day full of unexpected happiness.",
+  "I wish you confidence in everything you try.",
+  "I wish you peace when things get busy.",
+  "I wish you success in your goals.",
+  "I wish you plenty of reasons to laugh.",
+  "I wish you a beautiful and restful evening.",
+  "I wish you courage to follow your dreams.",
+  "I wish you good memories and new adventures.",
+  "I wish you kindness from the people around you.",
+  "I wish you a day that feels full of possibility."
+];
+
+const $ = id => document.getElementById(id);
+const pages = ["gate","home","detail","archive"];
+let activePage = "gate";
+let unlocked = false;
+let lastDay = -1;
+let archiveNext = -1;
+
+function today(){
+  return Math.max(0,Math.floor((Date.now()+OFFSET)/DAY)-START);
+}
+
+function dateLabel(day){
+  return new Date((START+day)*DAY).toLocaleDateString(
+    "en-US",{
+      timeZone:"UTC",
+      month:"long",
+      day:"numeric",
+      year:"numeric"
+    }
+  );
+}
+
+function surprise(day){
+  let n = day;
+  const opening = openings[n % openings.length];
+  n = Math.floor(n/openings.length);
+
+  const theme = themes[n % themes.length];
+  n = Math.floor(n/themes.length);
+
+  const middle = middles[n % middles.length];
+  n = Math.floor(n/middles.length);
+
+  const ending = endings[n % endings.length];
+  n = Math.floor(n/endings.length);
+
+  const line = n % theme.lines.length;
+
+  return {
+    title:theme.title,
+    letter:[opening,theme.lines[line],middle,ending],
+    appreciation:theme.lines[(line+1)%theme.lines.length],
+    poem:theme.poem,
+    gift:theme.gift,
+    secret:secrets[day%secrets.length],
+    question:questions[day%questions.length],
+    wish:wishes[day%wishes.length]
+  };
+}
+
+function showScreen(id){
+  pages.forEach(p=>$(p).classList.toggle("hidden",p!==id));
+  activePage=id;
+  window.scrollTo(0,0);
+}
+
+$("showPassword").addEventListener("change",e=>{
+  $("password").type=e.target.checked?"text":"password";
+});
+
+$("loginForm").addEventListener("submit",e=>{
+  e.preventDefault();
+
+  if($("password").value.trim().toLowerCase()!==PASSWORD.toLowerCase()){
+    $("loginError").classList.remove("hidden");
+    return;
+  }
+
+  unlocked=true;
+  $("loginError").classList.add("hidden");
+  $("password").value="";
+  $("password").type="password";
+  $("showPassword").checked=false;
+  openPage("home");
+});
+
+function lockSite(){
+  unlocked=false;
+  $("password").value="";
+  $("password").type="password";
+  $("showPassword").checked=false;
+  $("loginError").classList.add("hidden");
+  showScreen("gate");
+}
+
+function updateHome(){
+  const day=today();
+  $("todayTag").textContent=
+    "Day "+(day+1)+", "+dateLabel(day);
+  lastDay=day;
+}
+
+const pageInfo={
+  letter:["💌","Daily love letter"],
+  appreciation:["🌹","Today's appreciation"],
+  poem:["📝","A poem for Lynne"],
+  gift:["🎁","Your mystery gift"],
+  secret:["🔐","A secret note"],
+  question:["💭","Daily question"],
+  wish:["🌠","A wish for you"]
+};
+
+function addParagraph(container,value,className=""){
+  const p=document.createElement("p");
+  p.textContent=value;
+  p.className=className;
+  container.appendChild(p);
+}
+
+function openPage(page,day=today()){
+  if(!unlocked)return;
+
+  if(page==="home"){
+    updateHome();
+    showScreen("home");
+    return;
+  }
+
+  if(page==="archive"){
+    $("archiveList").replaceChildren();
+    archiveNext=today()-1;
+    loadMore();
+    showScreen("archive");
+    return;
+  }
+
+  if(!pageInfo[page]||day<0||day>today())return;
+
+  const data=surprise(day);
+  $("detailIcon").textContent=pageInfo[page][0];
+  $("detailTitle").textContent=
+    page==="letter"?data.title:pageInfo[page][1];
+  $("detailDate").textContent=
+    "Day "+(day+1)+", "+dateLabel(day);
+
+  const body=$("detailBody");
+  body.replaceChildren();
+
+  if(page==="letter"){
+    data.letter.forEach(line=>addParagraph(body,line));
+    const sign=document.createElement("div");
+    sign.className="signature";
+    sign.textContent="With love, Teddy ❤️";
+    body.appendChild(sign);
+  }else if(page==="poem"){
+    addParagraph(body,data.poem,"poem");
+  }else if(page==="gift"||page==="secret"){
+    const button=document.createElement("button");
+    button.className="full";
+    button.textContent=page==="gift"?
+      "🎁 Open your gift":"🔐 Reveal message";
+
+    const content=document.createElement("div");
+    content.className="card center hidden";
+    content.textContent=data[page];
+
+    button.onclick=()=>{
+      content.classList.remove("hidden");
+      button.classList.add("hidden");
+    };
+
+    body.append(button,content);
+  }else{
+    addParagraph(body,data[page]);
+  }
+
+  showScreen("detail");
+}
+
+function loadMore(){
+  const list=$("archiveList");
+
+  if(today()===0){
+    list.textContent="Your collection starts today. Previous surprises will appear here.";
+  }
+
+  let count=0;
+  while(archiveNext>=0&&count<15){
+    const day=archiveNext--;
+    const button=document.createElement("button");
+    button.className="archive-item";
+    button.textContent=
+      "💌 Day "+(day+1)+", "+dateLabel(day)+
+      " · "+surprise(day).title;
+    button.onclick=()=>openPage("letter",day);
+    list.appendChild(button);
+    count++;
+  }
+
+  $("more").classList.toggle("hidden",archiveNext<0);
+}
+
+function tick(){
+  const remaining=DAY-((Date.now()+OFFSET)%DAY);
+  const h=Math.floor(remaining/3600000);
+  const m=Math.floor(remaining/60000)%60;
+  const s=Math.floor(remaining/1000)%60;
+  const pad=n=>String(n).padStart(2,"0");
+
+  $("countdown").textContent=
+    pad(h)+":"+pad(m)+":"+pad(s);
+
+  if(unlocked&&today()!==lastDay){
+    updateHome();
+    if(activePage!=="gate")showScreen("home");
+  }
+}
+
+function floatingHeart(){
+  if(document.hidden)return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+
+  const icons=["💗","💕","✨","🌸","💖","🌹"];
+  const el=document.createElement("span");
+  el.className="float";
+  el.textContent=icons[Math.floor(Math.random()*icons.length)];
+  el.style.left=Math.random()*95+"vw";
+  el.style.fontSize=14+Math.random()*18+"px";
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),9000);
+}
+
+showScreen("gate");
+tick();
+setInterval(tick,1000);
+setInterval(floatingHeart,1200);
+document.addEventListener("visibilitychange",tick);
+</script>
+</body>
+</html>
+
